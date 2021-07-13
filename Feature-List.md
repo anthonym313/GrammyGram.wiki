@@ -1,0 +1,27 @@
+# Features
+
+## Account Creation
+- Users are able to create new accounts and delete accounts.
+- User can sign up, log-in and log-out
+- Application is not accessible without valid user credentials
+
+
+## Images
+- Users can Create(upload), View, Delete image(s) that they own.
+- Users can Update / Edit and Delete an image caption.
+
+## Likes
+- Users can like an image.
+- Users can dislike an image.
+- Users can return the "like/ dislike" status to neutral.
+
+## Commenting
+- Users are able to Create, View, Update, Delete their comment(s).
+
+## Feed
+- Users can view their followings photos in an organized scrollable list.
+- Unfollowed users photos are removed from feed. 
+
+## Followers
+- Users can add a different User to their "followers" list.
+- Users can unfollow, delete a different User from their "followers" list.
