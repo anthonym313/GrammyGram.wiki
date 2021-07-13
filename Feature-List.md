@@ -25,3 +25,4 @@
 ## Followers
 - Users can add a different User to their "followers" list.
 - Users can unfollow, delete a different User from their "followers" list.
+- Users can view a list of their followers.
