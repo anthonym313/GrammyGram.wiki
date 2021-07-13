@@ -1,6 +1,6 @@
-#Welcome to the Team11_AppToBeNamedLater wiki!
+# Welcome to the Team11_AppToBeNamedLater wiki!
 
-[## Feature List](https://github.com/anthonym313/Team11_AppToBeNamedLater/wiki/Feature-List)
+## [Feature List](https://github.com/anthonym313/Team11_AppToBeNamedLater/wiki/Feature-List)
 
 
 
