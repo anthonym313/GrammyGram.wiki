@@ -5,10 +5,6 @@
 - User can sign up, log-in and log-out
 - Application is not accessible without valid user credentials
 
-## Profile Page
-- Users have a profile page that renders a gallery of their photos
-- Users can view a list of their followers.
-
 ## Images
 - Users can Create(upload), View, Delete image(s) that they own.
 - Users can Update / Edit and Delete an image caption.
@@ -25,7 +21,10 @@
 - Users can view their followings photos in an organized scrollable list.
 - Unfollowed users photos are removed from feed. 
 
-## Followers
+## Followers(Bonus)
 - Users can add a different User to their "followers" list.
 - Users can unfollow, delete a different User from their "followers" list.
 
+## Profile Page(Bonus)
+- Users have a profile page that renders a gallery of their photos
+- Users can view a list of their followers.
