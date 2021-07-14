@@ -36,6 +36,9 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
+### Profile
+* As a logged in user, I want to 
+
 ### Images
 * As a user, I would like to upload an image and delete an image to share my photo with other users.
   * While on the feed:
@@ -61,7 +64,7 @@
 * As a user, I want to be able to view the posts of my followings photos
 
 
-### Followers
+### Followers(Bonus)
 * As a user, I want to be able to add or delete a user from my following list.
   * While on a user's profile page:
     * I can click a button to follow or unfollow a user
