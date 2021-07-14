@@ -35,3 +35,37 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
+
+### Images
+* As a user, I would like to upload an image and delete an image to share my photo with other users.
+  * While on the feed:
+    * I can see photos of my followings
+  * While on my photo:
+    * I can edit the photo caption
+    * I can delete the photo or caption
+
+### Likes
+* As a user, I want to be able to like or dislike a photo to give my very famous opinion to the world!
+  * While on a photo or feed:
+    * I can like or dislike a photo
+    * I can return the like or dislike status to the default neutral state
+
+### Commenting
+* As a user, I want to be able to comment on a photo to share my thoughts about another users Grammy.
+  * While on a photo:
+    * I can post a comment
+    * I can edit a comment
+    * I can delete a comment
+
+### Feed
+* As a user, I want to be able to view the posts of my followings photos
+
+
+### Followers
+* As a user, I want to be able to add or delete a user from my following list.
+  * While on a user's profile page:
+    * I can click a button to follow or unfollow a user
+  * While viewing the feed:
+    * Unfollowed user's posts do not show in my feed
+
+
