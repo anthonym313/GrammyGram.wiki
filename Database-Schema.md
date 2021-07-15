@@ -1,5 +1,5 @@
 # Database Scheme
-![image](https://github.com/anthonym313/GrammyGram/blob/main/Instagrammy%20(1).png?raw=true)
+![image](https://github.com/anthonym313/GrammyGram/blob/main/Instagrammy%20(2).png?raw=true)
 
 ### `users`
 |  column name   | data type | details                   |
