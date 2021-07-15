@@ -6,3 +6,7 @@ A list of all features needed for Minimal Viable Product .
 ## [User Stories and Acceptance Criteria](https://github.com/anthonym313/GrammyGram/wiki/User-Stories)
 List of user stories for each MVP feature and their acceptance criteria.
 
+## [Database Scheme]()
+Schema of the PostgreSQL database.
+
+
