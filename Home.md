@@ -1,5 +1,7 @@
 # Welcome to the GrammyGram wiki!
 
+GrammyGram, an [Instagram](https://instagram.com) clone, is a website for grammy winning artists to share their pictures of their grammys, and connect with other award winners.
+
 ## [Feature List](https://github.com/anthonym313/Team11_AppToBeNamedLater/wiki/Feature-List)
 A list of all features needed for Minimal Viable Product .
 
@@ -9,4 +11,6 @@ List of user stories for each MVP feature and their acceptance criteria.
 ## [Database Scheme](https://github.com/anthonym313/GrammyGram/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
+## [API Routes]()
 
+## [Frontend Routes]()
