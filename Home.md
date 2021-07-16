@@ -11,6 +11,8 @@ List of user stories for each MVP feature and their acceptance criteria.
 ## [Database Scheme](https://github.com/anthonym313/GrammyGram/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
-## [API Routes]()
-
 ## [Frontend Routes]()
+
+## [API Routes]()
+API routes that return the JSON that will be used by the frontend routes for accessing the sites Database.
+
