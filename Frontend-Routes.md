@@ -39,6 +39,13 @@ This page displays all the users that are using the app.
 `/explore`
 * `GET /user/:id`
 
+## Page Not Found
+### `/not-found`
+
+
+
+
+
 
 
 
