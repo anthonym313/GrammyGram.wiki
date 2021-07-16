@@ -63,6 +63,10 @@
 ### Feed
 * As a user, I want to be able to view the posts of my followings photos
 
+### Errors
+* As a user, when there is an error, I want to be taken to a error page
+  * While on the error page:
+    * I can click on a button that takes me back to the feed
 
 ### Followers(Bonus)
 * As a user, I want to be able to add or delete a user from my following list.
@@ -70,5 +74,4 @@
     * I can click a button to follow or unfollow a user
   * While viewing the feed:
     * Unfollowed user's posts do not show in my feed
-
 
