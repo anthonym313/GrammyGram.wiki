@@ -14,6 +14,6 @@ Schema of the PostgreSQL database.
 ## [Frontend Routes](https://github.com/anthonym313/GrammyGram/wiki/Frontend-Routes)
 Routes that render an Styled Page that the user interacts with.
 
-## [API Routes]()
+## [API Routes](https://github.com/anthonym313/GrammyGram/wiki/API-Documentation)
 API routes that return the JSON that will be used by the frontend routes for accessing the sites Database.
 
