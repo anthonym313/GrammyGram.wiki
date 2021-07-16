@@ -12,6 +12,7 @@ List of user stories for each MVP feature and their acceptance criteria.
 Schema of the PostgreSQL database.
 
 ## [Frontend Routes]()
+Routes that render an Styled Page that the user interacts with.
 
 ## [API Routes]()
 API routes that return the JSON that will be used by the frontend routes for accessing the sites Database.
