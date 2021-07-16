@@ -62,6 +62,10 @@
 
 ### Feed
 * As a user, I want to be able to view the posts of my followings photos
+  * While on the feed page
+    * I can click on a username to go to that user's profile page
+    * I can award a instagrammy or dislike a photo.
+
 
 ### Errors
 * As a user, when there is an error, I want to be taken to a error page
