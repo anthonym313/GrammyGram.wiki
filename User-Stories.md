@@ -37,7 +37,11 @@
       * So that I can easily log out to keep my information secure.
 
 ### Profile
-* As a logged in user, I want to 
+* As a logged in user, I want to go to a page that shows all of my images.
+  * While on the profile page:
+    * I can see all the photos that I have uploaded.
+    * I can delete one of my photos
+    * I can update my avatar
 
 ### Images
 * As a user, I would like to upload an image and delete an image to share my photo with other users.
